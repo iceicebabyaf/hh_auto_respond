@@ -1,0 +1,12 @@
+.env
+storage/temp_data
+hh_venv
+*.MD
+**/__pycache__/
+*.log
+.DS_Store
+.vscode/
+alembic.ini
+bot
+alembic/versions
+hh_api/endpoints/vacancies.py
